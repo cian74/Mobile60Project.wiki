@@ -63,3 +63,12 @@
 
 ![image](https://github.com/cian74/Mobile60Project/assets/131063119/d4c51592-5d11-4bc4-9578-60ca20d7f0a9)
 
+
+## References
+
+> https://forum.ionicframework.com/t/best-practice-for-importing-mobile-only-capacitor-plugins/210090
+
+> https://ionic.io/blog/building-angular-apps-with-ionic-and-standalone-components
+
+> https://ionicframework.com/docs/api/searchbar#debounce
+
