@@ -39,3 +39,6 @@
 ![image](https://github.com/cian74/Mobile60Project/assets/131063119/a369e789-5e3f-41bb-a30b-c0fb5fdcd2a7)
 ![image](https://github.com/cian74/Mobile60Project/assets/131063119/9ed7aacf-9685-4609-b244-b26fbf40ab92)
 
+## Watchlist Page
+![image](https://github.com/cian74/Mobile60Project/assets/131063119/e43f9264-f0b9-43e5-ae12-08250992ff8f)
+
