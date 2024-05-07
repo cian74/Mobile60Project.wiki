@@ -1,4 +1,4 @@
-# Home page
+# MovieList page
 
 ## Relevant code
 
