@@ -3,7 +3,7 @@
 ## Relevant code
 
 
-***The Launch utilise the Ionicons library for all icons used on the display.
+### The Launch Page utilises the Ionicons library for all icons used on the display.
 
 
 `addIcons({
