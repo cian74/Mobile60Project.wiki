@@ -72,3 +72,34 @@
 
 > https://ionicframework.com/docs/api/searchbar#debounce
 
+## Project requirements:
+
+* Data Binding properties: 
+
+> Interpolation: {{ item.title }} {{ item.release_date | date:'y' }} {{ item.vote_average }}
+
+> Property Binding: [routerLink]="['/details', item.id]" in <ion-item>. [src]="imageBaseUrl + '/w92' + item.poster_path" in <img> 
+
+> Event Binding: (ionInfinite)="loadMore($event)" in <ion-infinite-scroll>.
+
+> Attribute Binding: [message]="error" in <ion-alert>. [loadingSpinner]="crescent" in <ion-infinite-scroll-content>
+
+* Minimum four pages: 
+
+> Launch
+
+> Home
+
+> Details
+
+> Watchlist
+
+* Ionic Capacitor plugin:
+
+> Keyboard
+
+* Data Persistence
+
+>  `await this.storage.create();` `const savedWatchlist = await this.storage.get('watchlist');`
+
+
